@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiveUrlRec</string>
+    <string name="hint_url">Enter webpage or direct stream URL (https://...)</string>
+    <string name="btn_scan">Scan URL</string>
+    <string name="btn_paste">Paste</string>
+    <string name="btn_start_rec">Start Recording (MP4 H.264)</string>
+    <string name="btn_stop_rec">Stop Recording</string>
+    <string name="btn_open_video">Play Last Saved MP4</string>
+</resources>
